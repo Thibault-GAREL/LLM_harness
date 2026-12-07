@@ -390,6 +390,7 @@ None of these need a frontier model. They need a loop that respects the window, 
 <summary>📚 <b>My other learning notes</b></summary>
 
 - [transformer-alternatives](https://github.com/Thibault-GAREL/Transformer_alternative) (what tries to replace attention once the KV cache stops fitting)
+- [native-sparse-attention](https://github.com/Thibault-GAREL/Native_Sparse_Attention) (how DeepSeek makes attention read fewer tokens without losing quality)
 
 </details>
 
